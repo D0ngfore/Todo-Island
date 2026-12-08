@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">待办岛 GitHub 版</string>
+    <string name="widget_date">待办岛 · 日期</string>
+    <string name="widget_calendar">待办岛 · 日历</string>
+    <string name="widget_system">待办岛 · 系统</string>
+    <string name="widget_courses">待办岛 · 课程表</string>
+    <string name="widget_tasks">待办岛 · 待办清单</string>
+    <string name="widget_task_counts">待办岛 · 待办计数</string>
+    <string name="daily_tasks">日待办</string>
+    <string name="weekly_tasks">周待办</string>
+    <string name="quick_add">添加到待办岛 GitHub 版</string>
+    <string name="quick_add_shortcut">快速记待办</string>
+    <string name="task_widget_empty">暂无待办</string>
+    <string name="task_widget_remaining">未完成 %1$d</string>
+    <string name="task_widget_count_value">%1$d 未完成</string>
+    <string name="task_widget_daily_initial">日待办\n0 未完成</string>
+    <string name="task_widget_weekly_initial">周待办\n0 未完成</string>
+    <string name="task_widget_more">还有 %1$d 项</string>
+    <string name="task_widget_accessibility">%1$s，%2$d 项未完成</string>
+</resources>

@@ -1,0 +1,50 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="horizontal" android:background="@drawable/widget_card"
+    android:paddingStart="11dp" android:paddingEnd="11dp" android:paddingTop="6dp" android:paddingBottom="6dp">
+
+    <LinearLayout android:id="@+id/task_list_daily_section" android:layout_width="0dp" android:layout_height="match_parent"
+        android:layout_weight="1" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="25dp"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <TextView android:id="@+id/task_list_daily_title" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                style="@style/TaskWidgetHeading" android:text="@string/daily_tasks" />
+            <TextView android:id="@+id/task_list_daily_count" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" style="@style/TaskWidgetCaption" />
+            <TextView android:id="@+id/task_list_daily_add" android:layout_width="24dp"
+                android:layout_height="match_parent" android:gravity="center"
+                android:text="＋" android:textSize="17sp" android:contentDescription="@string/quick_add_shortcut"
+                android:visibility="gone" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/task_list_daily" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="19dp"
+                style="@style/TaskWidgetCaption" android:gravity="center_vertical" android:text="@string/task_widget_empty" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView android:id="@+id/task_list_divider" android:layout_width="1dp" android:layout_height="match_parent"
+        android:layout_marginStart="8dp" android:layout_marginEnd="8dp"
+        android:background="#C8D8EE" android:importantForAccessibility="no" />
+
+    <LinearLayout android:id="@+id/task_list_weekly_section" android:layout_width="0dp" android:layout_height="match_parent"
+        android:layout_weight="1" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="25dp"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <TextView android:id="@+id/task_list_weekly_title" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                style="@style/TaskWidgetHeading" android:text="@string/weekly_tasks" />
+            <TextView android:id="@+id/task_list_weekly_count" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" style="@style/TaskWidgetCaption" />
+            <TextView android:id="@+id/task_list_weekly_add" android:layout_width="24dp"
+                android:layout_height="match_parent" android:gravity="center"
+                android:text="＋" android:textSize="17sp" android:contentDescription="@string/quick_add_shortcut"
+                android:visibility="gone" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/task_list_weekly" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="19dp"
+                style="@style/TaskWidgetCaption" android:gravity="center_vertical" android:text="@string/task_widget_empty" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

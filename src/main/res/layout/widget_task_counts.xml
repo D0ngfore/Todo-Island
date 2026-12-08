@@ -1,0 +1,17 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="horizontal" android:gravity="center_vertical" android:baselineAligned="false"
+    android:background="@drawable/widget_task_counts_card" android:paddingStart="5dp" android:paddingEnd="5dp">
+
+    <TextView android:id="@+id/task_count_daily" android:layout_width="0dp"
+        android:layout_height="match_parent" android:layout_weight="1"
+        style="@style/TaskWidgetCount" android:text="@string/task_widget_daily_initial" />
+
+    <TextView android:id="@+id/task_count_divider" android:layout_width="1dp" android:layout_height="22dp"
+        android:background="#536582" android:importantForAccessibility="no" />
+
+    <TextView android:id="@+id/task_count_weekly" android:layout_width="0dp"
+        android:layout_height="match_parent" android:layout_weight="1"
+        style="@style/TaskWidgetCount" android:text="@string/task_widget_weekly_initial" />
+</LinearLayout>

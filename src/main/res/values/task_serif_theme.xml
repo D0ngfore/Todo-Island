@@ -1,0 +1,9 @@
+<resources>
+    <style name="TaskWidgetSerifTheme">
+        <item name="android:fontFamily">@font/task_serif</item>
+        <item name="android:textViewStyle">@style/TaskWidgetSerifText</item>
+    </style>
+    <style name="TaskWidgetSerifText" parent="android:style/Widget.Material.TextView">
+        <item name="android:fontFamily">@font/task_serif</item>
+    </style>
+</resources>

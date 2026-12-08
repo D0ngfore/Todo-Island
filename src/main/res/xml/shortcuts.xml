@@ -1,0 +1,7 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="quick_add" android:enabled="true" android:icon="@drawable/island"
+        android:shortcutShortLabel="@string/quick_add_shortcut">
+        <intent android:action="android.intent.action.VIEW"
+            android:targetPackage="com.todoisland.mobile.github" android:targetClass="com.todoisland.mobile.QuickAddActivity" />
+    </shortcut>
+</shortcuts>

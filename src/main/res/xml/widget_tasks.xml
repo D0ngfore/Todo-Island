@@ -1,0 +1,9 @@
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="250dp" android:minHeight="110dp"
+    android:targetCellWidth="4" android:targetCellHeight="2"
+    android:configure="com.todoisland.mobile.TaskWidgetSettings"
+    android:widgetFeatures="reconfigurable|configuration_optional"
+    android:initialLayout="@layout/widget_tasks" android:previewLayout="@layout/widget_tasks"
+    android:previewImage="@drawable/island"
+    android:updatePeriodMillis="1800000" android:resizeMode="none"
+    android:widgetCategory="home_screen" />
